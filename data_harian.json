@@ -1,0 +1,78 @@
+{
+  "report_date": "2025-10-10",
+  "initial_stock": {
+    "T01": {
+      "product": "CPO",
+      "stock": 1500.0
+    },
+    "T02": {
+      "product": "CPO",
+      "stock": 2000.0
+    },
+    "T03": {
+      "product": "OLEIN",
+      "stock": 0.0
+    },
+    "T04": {
+      "product": "STEARIN",
+      "stock": 0.0
+    }
+  },
+  "final_physical_stock": {
+    "T01": {
+      "stock": 2049.5
+    },
+    "T02": {
+      "stock": 999.8
+    },
+    "T03": {
+      "stock": 591.8
+    },
+    "T04": {
+      "stock": 197.9
+    }
+  },
+  "transactions": [
+    {
+      "type": "RECEIVE",
+      "tank_id": "T01",
+      "quantity": 500.0,
+      "product": "CPO"
+    },
+    {
+      "type": "RECEIVE",
+      "tank_id": "T01",
+      "quantity": 50.0,
+      "product": "CPO"
+    },
+    {
+      "type": "PROCESS_OUT",
+      "tank_id": "T02",
+      "quantity": 1000.0
+    },
+    {
+      "type": "PROCESS_IN",
+      "tank_id": "T03",
+      "product": "OLEIN",
+      "quantity": 592.0
+    },
+    {
+      "type": "PROCESS_IN",
+      "tank_id": "T04",
+      "product": "STEARIN",
+      "quantity": 198.0
+    },
+    {
+      "type": "SELL",
+      "tank_id": "T03",
+      "quantity": 200.0
+    },
+    {
+      "type": "TRANSFER",
+      "from_tank_id": "T01",
+      "to_tank_id": "T02",
+      "quantity": 100.0,
+      "product": "RBDPO"
+    }
+  ]
+}

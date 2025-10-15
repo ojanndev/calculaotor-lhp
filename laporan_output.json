@@ -1,0 +1,56 @@
+{
+    "report_date": "2025-10-10",
+    "tank_summaries": [
+        {
+            "tank_id": "T01",
+            "product": "CPO",
+            "opening_stock": 1500,
+            "total_in": 550,
+            "total_out": 100,
+            "calculated_closing_stock": 1950,
+            "physical_closing_stock": 2049.5,
+            "loss_gain": 99.5
+        },
+        {
+            "tank_id": "T02",
+            "product": "RBDPO",
+            "opening_stock": 2000,
+            "total_in": 100,
+            "total_out": 1000,
+            "calculated_closing_stock": 1100,
+            "physical_closing_stock": 999.8,
+            "loss_gain": -100.2
+        },
+        {
+            "tank_id": "T03",
+            "product": "OLEIN",
+            "opening_stock": 0,
+            "total_in": 592,
+            "total_out": 200,
+            "calculated_closing_stock": 392,
+            "physical_closing_stock": 591.8,
+            "loss_gain": 199.8
+        },
+        {
+            "tank_id": "T04",
+            "product": "STEARIN",
+            "opening_stock": 0,
+            "total_in": 198,
+            "total_out": 0,
+            "calculated_closing_stock": 198,
+            "physical_closing_stock": 197.9,
+            "loss_gain": -0.1
+        }
+    ],
+    "production_summary": {
+        "cpo_processed_ton": 1000,
+        "olein_produced_ton": 592,
+        "stearin_produced_ton": 198,
+        "total_product_produced_ton": 790,
+        "yield_percentage": 79
+    },
+    "transaction_summary": {
+        "total_received_ton": 550,
+        "total_sold_ton": 200
+    }
+}
